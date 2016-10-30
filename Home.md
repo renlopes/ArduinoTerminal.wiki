@@ -36,7 +36,7 @@ Apesar de não recomendar porque essa versão sempre está mais desatualizada, o
     sudo apt-get install arduino-mk    
 `
 
-Por fim, clone este repositório com o git ou siplesmente copie o arquivo "makefile" para a pasta que você pretende desenvolver seus projetos.
+Por fim, clone este repositório com o git ou simplesmente copie o arquivo "makefile" para a pasta que você pretende desenvolver seus projetos.
 
 ## Configuração
 
@@ -52,7 +52,8 @@ no child foram previstos as versões mais comuns do Arduino,
 `
       # --- ARDUINO MEGA2560 IDE 1.6+
 `
-cada bloco com essa sintaxe tem as variáveis que precisam ser descomentadas para o funcionamento, lembre-se de deixar *APENAS UM DOS BLOCOS* descomentados.
+cada bloco com essa sintaxe tem as variáveis que precisam ser descomentadas para o funcionamento, lembre-se de deixar *APENAS UM DOS BLOCOS* descomentados. Por padrão o makefile mestre supõe que a placa em uso é o Arduino UNO,
+mas eu deixei setada a Arduino Mega2560 usada nos testes.
 
 note que existe a variável MONITOR_PORT no bloco que é a responsável por endereçar a sua placa que está conectada a porta serial, por padrão é usada a /dev/ttyACM0, mas você pode confirmar abrindo a IDE do Arduino normalmente e vendo se está igual a opção do menu: tools > port (ferramentas > porta).
 
@@ -64,3 +65,6 @@ Esta variável serve para endereçar uma pasta que tenha bibliotecas pessoais do
 Crie uma pasta para seu projeto e dentro dela coloque o child que você configurou. Abra o editor de texto da sua preferência e crie seu código seguindo a sintaxe do arduino. Salve com a extensão .ino e use o comando _make_ para compilar o código. Com a placa conectada use o comando _make upload_ para fazer o upload do código para o controlador. Divirta-se.
 
 Para mais informações e usos avançados (em inglês), consulte o repositório [mestre](https://github.com/sudar/Arduino-Makefile)
+
+PS: Testado no Arduino Mega 2560, necessita de testes em outras versões, reportar com issues os testes se possível.
+Grato.
