@@ -19,7 +19,9 @@ Primeiramente algumas dependências precisam se instaladas no debian:
 
 `
     sudo apt-get update
+`
 
+`
     sudo apt-get install -y libdevice-serialport-perl libyaml-perl python-serial
 `
 
