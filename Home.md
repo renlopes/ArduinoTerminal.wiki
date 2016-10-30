@@ -66,5 +66,5 @@ Crie uma pasta para seu projeto e dentro dela coloque o child que você configur
 
 Para mais informações e usos avançados (em inglês), consulte o repositório [mestre](https://github.com/sudar/Arduino-Makefile)
 
-PS: Testado no Arduino Mega 2560, necessita de testes em outras versões, reportar com issues os testes se possível.
+PS: Testado no Arduino Mega 2560, necessita de testes em outras versões, reportar com [issues](https://github.com/alessonrenato/ArduinoTerminal/issues) os testes se possível.
 Grato.
