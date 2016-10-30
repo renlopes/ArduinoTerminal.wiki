@@ -45,7 +45,7 @@ Por fim, clone este repositório com o git ou simplesmente copie o arquivo "make
 
 Para o funcionamento da child algumas variáveis no makefile precisam ser configuradas:
 
-- ARDUINO_DIR= (troque o que estiver despois do = pelo caminho até onde está instalado o software do Arduino)
+- ARDUINO_DIR= (troque o que estiver depois do = pelo caminho até onde está instalado o software do Arduino)
 
 - ARDMK_DIR= (aqui você troca pelo caminho até onde está o makefile mestre que você baixou)
 
