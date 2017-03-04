@@ -13,7 +13,7 @@ repositório mestre para a criação das childs é bastante confuso para a maior
 - Sistema linux (no meu caso instalei sem problemas no Debian Jessie)
 - Ter uma placa Arduino.
 
-## Instalação
+## Instalação Avançada
 
 Primeiramente algumas dependências precisam se instaladas no debian:
 
@@ -32,12 +32,6 @@ Agora vamos fazer o download do makefile mestre pelo git:
 `
 
 Caso não queira usar o git faça o download zip do arquivo pelo [link](https://github.com/sudar/Arduino-Makefile/archive/master.zip) e extrair em uma pasta de sua escolha.
-
-Apesar de não recomendar porque essa versão sempre está mais desatualizada, o mestre também pode ser baixado pelo apt-get:
-
-`
-    sudo apt-get install arduino-mk    
-`
 
 Por fim, clone este repositório com o git ou simplesmente copie o arquivo "makefile" para a pasta que você pretende desenvolver seus projetos.
 
