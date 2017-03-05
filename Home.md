@@ -45,14 +45,16 @@ Para o funcionamento da child algumas variáveis no makefile precisam ser config
 
 - Seleção das placas:
 
-no child foram previstos as versões mais comuns do Arduino,
 `
-      # --- ARDUINO MEGA2560 IDE 1.6+
+BOARD_TAG=mega2560
 `
-cada bloco com essa sintaxe tem as variáveis que precisam ser descomentadas para o funcionamento, lembre-se de deixar *APENAS UM DOS BLOCOS* descomentados. Por padrão o makefile mestre supõe que a placa em uso é o Arduino UNO,
-mas eu deixei setada a Arduino Mega2560 usada nos testes.
+Seleciona a placa que será usada (no exemplo está selecionada a Arduino mega 2560, caso não saiba qual tag do seu modelo, digite no prompt:
 
-note que existe a variável MONITOR_PORT no bloco que é a responsável por endereçar a sua placa que está conectada a porta serial, por padrão é usada a /dev/ttyACM0, mas você pode confirmar abrindo a IDE do Arduino normalmente e vendo se está igual a opção do menu: tools > port (ferramentas > porta).
+`
+ make show_boards
+`
+- MONITOR_PORT=/dev/ttyACM0
+Por padrão essa é a porta usada, mas você pode confirmar abrindo a IDE do Arduino normalmente e vendo se está igual a opção do menu: tools > port (ferramentas > porta) e alterar na variável.
 
 - ARDUINO_LIBS=
 Esta variável serve para endereçar uma pasta que tenha bibliotecas pessoais do usuário que ele deseje adicionar aos projetos. O makefile autodetecta bibliotecas inseridas em uma pasta libraries/, dentro da pasta do projeto ou na pasta libraries/ padrão que vem junto ao software da IDE, bastando apenas fazer os includes no código.
